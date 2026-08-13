@@ -6,7 +6,7 @@
 
 I enjoy turning ideas into useful products and learning by building. I’ve worked on web applications, mobile apps, database-backed systems, and desktop software.
 
-🌐 [Portfolio](https://ughurkarim.github.io/portfolio) ·
+🌐 [Portfolio](https://ughurkarim.com) ·
 💼 [LinkedIn](https://www.linkedin.com/in/ughurkarim) ·
 📧 [Email](mailto:ughurkarim@g.ucla.edu)
 
