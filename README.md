@@ -15,18 +15,18 @@ I develop full-stack products across **web, mobile, and cloud**, with a focus on
 
 ---
 
-## 👨‍💻 About Me
+## About Me
 
-- 🎓 Studying **Mathematics of Computation at UCLA**
-- 💻 Software engineer focused on **full-stack and product engineering**
-- ⚙️ Experienced with **web applications, mobile apps, APIs, databases, cloud infrastructure, and automated testing**
-- 🏆 Currently developing **Trophy XI**, a World Cup drafting and match-simulation platform
+- Studying **Mathematics of Computation at UCLA**
+- Software engineer focused on **full-stack and product engineering**
+- Experienced with **web applications, mobile apps, APIs, databases, cloud infrastructure, and automated testing**
+- Currently developing **Trophy XI**, a World Cup drafting and match-simulation platform
 
 ---
 
-## 🚀 Featured Projects
+## Featured Projects
 
-### 🏆 [Trophy XI](https://trophyxi.com)
+### [Trophy XI](https://trophyxi.com)
 
 World Cup drafting and match-simulation platform powered by historical football data.
 
@@ -36,49 +36,49 @@ World Cup drafting and match-simulation platform powered by historical football 
 - Uses automated testing and validation to maintain data and simulation reliability
 - Deploys production assets through AWS infrastructure and CloudFront
 
-### 🎵 [SpotiFeel](https://spoti-feel.vercel.app/)
+### [SpotiFeel](https://spoti-feel.vercel.app/)
 
 Spotify analytics dashboard for exploring listening habits, playlists, lyrics, and music recommendations.
 
 `React` `JavaScript` `Spotify API`
 
-### 🍽️ Bruin Food
+### Bruin Food
 
 UCLA-focused dining and peer-to-peer food delivery platform.
 
 `React` `Node.js` `PostgreSQL`
 
-### ⚔️ [Clash Royale Deck Builder](https://www.youtube.com/watch?v=HkP-oIaV3Xc)
+### [Clash Royale Deck Builder](https://www.youtube.com/watch?v=HkP-oIaV3Xc)
 
 Desktop application for constructing and evaluating Clash Royale decks.
 
 `Java` `JavaFX`
 
-### 🧠 [Bias By Us](https://bias-by-us.netlify.app/)
+### [Bias By Us](https://bias-by-us.netlify.app/)
 
 Interactive educational website that introduces children to bias in machine-learning algorithms.
 
 ---
 
-## 💼 Experience
+## Experience
 
 ### Quilly
 **Lead Software Engineer / Software Engineer Intern**
 
 Developed full-stack products for creating and sharing digital postcards and personalized compliment cards.
 
-💌 [Compliment Machine](https://complimentmachine.vercel.app/)
+[Compliment Machine](https://complimentmachine.vercel.app/)
 
 ### Creative Labs
 **Software Engineer**
 
 Developed **Nomie**, an iOS digital-wellness application that uses screen-time insights and personalized recommendations to encourage healthier digital habits.
 
-📱 [View Nomie](https://github.com/MichaelSuarezR/Nomie)
+[View Nomie](https://github.com/MichaelSuarezR/Nomie)
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 **Languages**  
 TypeScript · JavaScript · Python · C++ · C · Java · Swift
@@ -94,7 +94,7 @@ AWS · CloudFront · Vercel · Vitest · Playwright · Git
 
 ---
 
-## ♟️ Outside of Code
+## Outside of Code
 
 Weightlifting · Running · Reading · Chess · Soccer · Basketball
 
