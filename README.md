@@ -63,7 +63,7 @@ Interactive educational website that introduces children to bias in machine-lear
 ## Experience
 
 ### Quilly
-**Lead Software Engineer / Software Engineer Intern**
+**Software Engineer**
 
 Developed full-stack products for creating and sharing digital postcards and personalized compliment cards.
 
